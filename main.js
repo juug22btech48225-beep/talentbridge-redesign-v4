@@ -1,25 +1,25 @@
-/* Hunt Global — Sample 4 · brand-true, GSAP-driven, BlueYard centerpiece */
+/* Talentbridge — Sample 4 · brand-true, GSAP-driven, BlueYard centerpiece */
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 const gsap = window.gsap, ST = window.ScrollTrigger;
 gsap.registerPlugin(ST);
 
-/* ===================== DATA (huntglobal.co) ===================== */
+/* ===================== DATA (talentbridge.co) ===================== */
 const COMPANIES = [
   { id: 'biltflow', name: 'Biltflow', cat: 'Construction Intelligence', logo: 'assets/biltflow.svg', tint: 'var(--t-sand)',
     desc: 'The AI operating system for construction — BiltFlow OS™ connects every team, document, estimate, and supplier into one intelligent agentic workflow, from site discovery to project closeout.',
-    site: 'https://biltflow.com/', page: 'https://www.huntglobal.co/portfolio/biltflow', meta: ['BiltFlow OS™', 'Agentic workflow', 'Site discovery → closeout'] },
+    site: 'https://biltflow.com/', page: 'https://www.talentbridge.co/portfolio/biltflow', meta: ['BiltFlow OS™', 'Agentic workflow', 'Site discovery → closeout'] },
   { id: 'replaice', name: 'Replaice Technologies', cat: 'Technology and Engineering', logo: 'assets/replaice.png', tint: 'var(--t-sky)',
     desc: 'Autonomous AI Agents for enterprise growth — agentic CRM/ERP/HRMS/DMS systems, enterprise RAG (eRAG), AI Agent Workspace, LLM gateway.',
-    site: 'https://replaice.ai/', page: 'https://www.huntglobal.co/portfolio/replaice-technologies', meta: ['Agentic CRM/ERP/HRMS/DMS', 'eRAG', 'AI Agent Workspace', 'LLM gateway'] },
+    site: 'https://replaice.ai/', page: 'https://www.talentbridge.co/portfolio/replaice-technologies', meta: ['Agentic CRM/ERP/HRMS/DMS', 'eRAG', 'AI Agent Workspace', 'LLM gateway'] },
   { id: 'huntjobs', name: 'HuntJobs', cat: 'AI · Talent Marketplace', logo: 'assets/huntjobs.webp', tint: 'var(--t-lav)',
     desc: 'Your next opportunity, delivered in a heartbeat. An AI-powered jobs marketplace matching professionals with employers globally. Mobile apps available on the App Store and Google Play; used by candidates hired at major global companies.',
-    site: 'https://huntjobs.ai/', page: 'https://www.huntglobal.co/portfolio/huntjobs', meta: ['App Store', 'Google Play'] },
-  { id: 'northstar', name: 'Northstar', full: 'Northstar Humanoids and Robotics', cat: 'Humanoids · Robotics', logo: null, wordmark: 'NORTHSTAR', tint: 'var(--t-gold)',
-    desc: 'Humanoids for industry. Northstar builds humanoid robotics and operational intelligence for industrial environments, operating from Singapore, Bangalore and San Francisco — orchestrated and governed from Singapore.',
-    site: null, page: 'https://www.huntglobal.co/portfolio/northstar', meta: ['Singapore', 'Bangalore', 'San Francisco'] },
+    site: 'https://huntjobs.ai/', page: 'https://www.talentbridge.co/portfolio/huntjobs', meta: ['App Store', 'Google Play'] },
+  { id: 'skyforge', name: 'Skyforge', full: 'Skyforge Humanoids and Robotics', cat: 'Humanoids · Robotics', logo: null, wordmark: 'SKYFORGE', tint: 'var(--t-gold)',
+    desc: 'Humanoids for industry. Skyforge builds humanoid robotics and operational intelligence for industrial environments, operating from Singapore, Bangalore and San Francisco — orchestrated and governed from Singapore.',
+    site: null, page: 'https://www.talentbridge.co/portfolio/skyforge', meta: ['Singapore', 'Bangalore', 'San Francisco'] },
   { id: 'tribe', name: 'Tribe', cat: 'Property and Lifestyle Technology', logo: 'assets/tribe.svg', tint: 'var(--t-sage)',
     desc: 'The AI-powered operating and lifestyle platform for modern rental communities - connecting leasing, residents, property teams and neighbourhood services through one intelligent experience.',
-    site: null, page: 'https://www.huntglobal.co/portfolio/tribe', meta: ['Rental communities', 'Leasing · residents · services'] }
+    site: null, page: 'https://www.talentbridge.co/portfolio/tribe', meta: ['Rental communities', 'Leasing · residents · services'] }
 ];
 const CITIES = [
   { name: 'Singapore', tag: 'Group HQ', tz: 'Asia/Singapore', ll: [1.35, 103.82] },
@@ -37,7 +37,7 @@ const REGIONS = [
 const TICKER = [
   'Singapore’s Global Technology Holding Group', '120+ team worldwide · 39+ patents filed · 4 operating regions',
   'Biltflow — BiltFlow OS™ for construction', 'Replaice — enterprise RAG, AI Agent Workspace, LLM gateway',
-  'HuntJobs — on the App Store and Google Play', 'Northstar — humanoids for industry',
+  'HuntJobs — on the App Store and Google Play', 'Skyforge — humanoids for industry',
   'Tribe — operating platform for rental communities', 'Insight — Enterprise AI and Institutional Governance'
 ];
 
@@ -188,7 +188,7 @@ const AGENTS = [
   { label: 'Biltflow', id: 'biltflow', ring: 0, ph: 0.2, sp: 0.16 },
   { label: 'Replaice', id: 'replaice', ring: 1, ph: 2.1, sp: 0.12 },
   { label: 'HuntJobs', id: 'huntjobs', ring: 2, ph: 4.0, sp: 0.1 },
-  { label: 'Northstar', id: 'northstar', ring: 1, ph: 5.2, sp: 0.12 },
+  { label: 'Skyforge', id: 'skyforge', ring: 1, ph: 5.2, sp: 0.12 },
   { label: 'Group HQ', id: 'hq', ring: 0, ph: 3.4, sp: 0.16 }
 ];
 const RINGS = [{ rx: 160, ry: 70, rot: -20 }, { rx: 230, ry: 110, rot: 25 }, { rx: 270, ry: 160, rot: -60 }];
@@ -456,10 +456,10 @@ $('#form').addEventListener('submit', e => {
   e.preventDefault(); const f = new FormData(e.target);
   const sub = `${f.get('topic')} — ${f.get('company') || f.get('name')}`;
   const body = `Name: ${f.get('name')}\nEmail: ${f.get('email')}\nCompany: ${f.get('company') || '-'}\nEnquiry: ${f.get('topic')}\n\n${f.get('message')}`;
-  location.href = `mailto:hello@huntglobal.co?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}`;
+  location.href = `mailto:hello@talentbridge.co?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}`;
   $('#note').textContent = 'Your email app should now be open with the enquiry ready to send.';
 });
-$('#news').addEventListener('submit', e => { e.preventDefault(); location.href = `mailto:hello@huntglobal.co?subject=${encodeURIComponent('Newsletter subscription')}&body=${encodeURIComponent('Please subscribe: ' + $('#nEmail').value)}`; toast('Opening your email app…'); });
+$('#news').addEventListener('submit', e => { e.preventDefault(); location.href = `mailto:hello@talentbridge.co?subject=${encodeURIComponent('Newsletter subscription')}&body=${encodeURIComponent('Please subscribe: ' + $('#nEmail').value)}`; toast('Opening your email app…'); });
 
 /* ===================== BLUEYARD CENTERPIECE: brand orb ===================== */
 const NOISE = `vec3 mod289(vec3 x){return x-floor(x*(1.0/289.0))*289.0;}vec4 mod289(vec4 x){return x-floor(x*(1.0/289.0))*289.0;}vec4 permute(vec4 x){return mod289(((x*34.0)+1.0)*x);}vec4 taylorInvSqrt(vec4 r){return 1.79284291400159-0.85373472095314*r;}
