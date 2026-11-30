@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hunt Global — Building companies for an autonomous world</title>
+<meta name="description" content="Singapore's Global Technology Holding Group. We build the companies that define industries. We invest our own capital, operate from within, and hold proprietary IP designed to compound.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="loading">
+
+<!-- Brand monogram symbol (from huntglobal.co) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="hgGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3A3D42"/><stop offset="55%" stop-color="#131417"/><stop offset="100%" stop-color="#4A4E55"/></linearGradient>
+    <linearGradient id="hgGradW" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="55%" stop-color="#d9dbe0"/><stop offset="100%" stop-color="#ffffff"/></linearGradient>
+    <symbol id="hgMark" viewBox="0 0 520 490">
+      <g transform="translate(0,490) scale(0.1,-0.1)">
+        <path class="hg-a" d="M2175 4409 c-16 -12 -115 -74 -220 -138 l-190 -118 -3 -1032 -2 -1031 -238 -1 c-130 -1 -304 -3 -387 -5 -82 -1 -162 0 -177 3 l-28 5 0 759 c0 418 -2 759 -4 759 -2 0 -62 -37 -133 -82 -71 -46 -165 -105 -211 -133 l-82 -50 0 -1321 0 -1321 217 -134 c119 -74 221 -135 225 -137 4 -2 9 302 10 675 l3 678 403 3 402 2 0 -347 c0 -192 3 -594 7 -895 l6 -548 217 0 217 0 6 422 c10 581 9 4008 0 4007 -5 0 -21 -9 -38 -20z"/>
+        <path class="hg-b" d="M2612 2081 c1 -5 75 -72 162 -150 l159 -141 261 -2 c144 -1 329 -3 411 -3 83 -1 151 -4 153 -8 1 -4 2 -157 2 -339 l-1 -333 -237 -139 c-493 -290 -1207 -720 -1214 -730 -4 -6 -8 -62 -8 -123 l0 -113 264 0 264 0 358 218 c198 120 445 271 549 336 105 65 237 148 295 183 58 35 108 67 112 71 4 4 8 293 9 642 l2 635 -772 3 c-446 1 -771 -2 -769 -7z"/>
+        <path class="hg-arc" fill="#5B9BFF" d="M2584 4256 c-55 -37 -64 -55 -64 -127 0 -53 21 -85 75 -119 30 -18 44 -21 88 -15 28 4 63 13 77 20 30 16 61 51 53 59 -30 30 243 -39 392 -99 702 -281 1214 -882 1374 -1610 58 -264 67 -638 22 -890 -104 -583 -417 -1089 -897 -1452 -16 -12 -24 -22 -18 -22 18 -1 154 106 261 205 382 354 627 834 699 1364 30 224 14 559 -37 800 -122 567 -497 1106 -1004 1444 -184 122 -411 226 -627 286 -134 37 -167 48 -152 49 14 1 2 64 -16 86 -15 19 -113 55 -148 55 -15 0 -50 -15 -78 -34z"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- LOADER: the HG mark draws itself -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-mark">
+    <svg viewBox="0 0 520 490" class="draw-mark">
+      <g transform="translate(0,490) scale(0.1,-0.1)">
+        <path pathLength="1" d="M2175 4409 c-16 -12 -115 -74 -220 -138 l-190 -118 -3 -1032 -2 -1031 -238 -1 c-130 -1 -304 -3 -387 -5 -82 -1 -162 0 -177 3 l-28 5 0 759 c0 418 -2 759 -4 759 -2 0 -62 -37 -133 -82 -71 -46 -165 -105 -211 -133 l-82 -50 0 -1321 0 -1321 217 -134 c119 -74 221 -135 225 -137 4 -2 9 302 10 675 l3 678 403 3 402 2 0 -347 c0 -192 3 -594 7 -895 l6 -548 217 0 217 0 6 422 c10 581 9 4008 0 4007 -5 0 -21 -9 -38 -20z"/>
+        <path pathLength="1" d="M2612 2081 c1 -5 75 -72 162 -150 l159 -141 261 -2 c144 -1 329 -3 411 -3 83 -1 151 -4 153 -8 1 -4 2 -157 2 -339 l-1 -333 -237 -139 c-493 -290 -1207 -720 -1214 -730 -4 -6 -8 -62 -8 -123 l0 -113 264 0 264 0 358 218 c198 120 445 271 549 336 105 65 237 148 295 183 58 35 108 67 112 71 4 4 8 293 9 642 l2 635 -772 3 c-446 1 -771 -2 -769 -7z"/>
+      </g>
+      <circle class="orbit" cx="226" cy="297" r="235" pathLength="1"/>
+      <circle class="orbit-dot" cx="262" cy="65" r="13"/>
+    </svg>
+  </div>
+  <div class="loader-word"><b>HUNT</b><span>GLOBAL</span></div>
+  <div class="loader-foot mono"><span>Singapore · Global Technology Holding Group</span><span id="lpct">000</span></div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<canvas id="orb" aria-hidden="true"></canvas>
+<div class="progress" aria-hidden="true"><b id="progress"></b></div>
+
+<!-- HEADER -->
+<header class="top" id="top">
+  <a href="#hero" class="logo" aria-label="Hunt Global — home">
+    <svg class="logo-mark" viewBox="0 0 520 490" aria-hidden="true"><use href="#hgMark"/></svg>
+    <span class="logo-word"><b>HUNT</b><span>GLOBAL</span></span>
+  </a>
+  <nav class="nav" aria-label="Primary">
+    <a href="#house">About</a><a href="#portfolio">Portfolio</a><a href="#practice">Practice</a><a href="#governance">Insights</a><a href="#regions">Regions</a>
+  </nav>
+  <div class="top-r">
+    <a href="#contact" class="contact-btn">Contact</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Site menu" hidden>
+  <button class="menu-x" id="menuX" aria-label="Close menu">✕</button>
+  <ol class="menu-list" id="menuList"></ol>
+  <div class="menu-foot mono"><a href="mailto:hello@huntglobal.co">hello@huntglobal.co</a><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div>
+</nav>
+
+<!-- BlueYard-style chapter counter + live ticker -->
+<div class="counter" id="counter">
+  <div class="counter-n"><span class="mono" id="cNum">01</span><em class="mono">/ <span id="cTot">08</span></em></div>
+  <div class="counter-arr"><button id="cUp" aria-label="Previous chapter">↑</button><button id="cDn" aria-label="Next chapter">↓</button></div>
+</div>
+<div class="ticker" id="ticker">
+  <span class="ticker-live mono">Live</span>
+  <div class="ticker-win"><div class="ticker-run mono" id="tickerRun"></div></div>
+  <button class="ticker-x" id="tickerX" aria-label="Hide ticker">✕</button>
+</div>
+
+<main>
+
+<!-- 01 HERO: sunrise video that shrinks into a frame on scroll -->
+<section class="hero" id="hero" data-theme="dark" data-chapter="Hunt Global">
+  <div class="hero-pin">
+    <div class="hero-media" id="heroMedia">
+      <video id="heroVideo" src="assets/hero-sunrise.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+      <div class="hero-shade"></div>
+    </div>
+    <div class="hero-mark" id="heroMark" aria-hidden="true"><svg viewBox="0 0 520 490"><use href="#hgMark"/></svg></div>
+    <div class="floaters" id="floaters" aria-label="Portfolio companies"></div>
+    <div class="hero-copy" id="heroCopy">
+      <p class="eyebrow mono"><i></i>Singapore · Global Technology Holding Group</p>
+      <h1 class="hero-h"><span class="ln"><span>Building companies for</span></span><span class="ln"><span>an autonomous world</span></span></h1>
+      <div class="hero-row">
+        <p class="hero-sub">A Singapore institution.<br>Built for the world.</p>
+        <a href="#portfolio" class="btn-line">Explore our portfolio <span>→</span></a>
+      </div>
+    </div>
+    <div class="hero-stats" id="heroStats">
+      <div><b data-count="5">0</b><span class="mono">Portfolio companies</span></div>
+      <div><b data-count="120" data-suf="+">0</b><span class="mono">Team worldwide</span></div>
+      <div><b data-count="4">0</b><span class="mono">Operating regions</span></div>
+      <div><b data-count="39" data-suf="+">0</b><span class="mono">Patents filed</span></div>
+    </div>
+    <div class="hero-after" id="heroAfter"><p class="mono">SGT <b id="sgt">--:--:--</b></p><p>A Singapore institution. Built for the world.</p></div>
+  </div>
+</section>
+
+<!-- 02 ONE HOUSE -->
+<section class="house" id="house" data-theme="light" data-chapter="Under one house">
+  <div class="wrap">
+    <p class="kicker mono"><span>01</span>Hunt Global</p>
+    <h2 class="sweep" id="sweep">Capital, technology and operating capability under one house.</h2>
+    <div class="house-cols">
+      <p class="up">Singapore's Global Technology Holding Group. We build the companies that define industries. We invest our own capital, operate from within, and hold proprietary IP designed to compound.</p>
+      <p class="up"><strong>Permanent Capital and Operational Depth.</strong> We deploy our own patient capital with complete alignment. Our 120+ team works inside every venture — we build from within, not advise from the sidelines, navigating the complexities of global expansion from a stable, institutional base.</p>
+    </div>
+    <a href="https://www.huntglobal.co/about" target="_blank" rel="noopener" class="btn-line dark up">About Hunt Global <span>→</span></a>
+  </div>
+</section>
+
+<!-- 03 THE HEART: orbital agent system -->
+<section class="heart" id="heart" data-theme="dark" data-chapter="The Heart">
+  <div class="wrap heart-grid">
+    <div class="heart-copy">
+      <p class="kicker mono"><span>02</span>Operations</p>
+      <h2 class="h2">The Heart.</h2>
+      <p class="lead up">Orchestrated from Singapore. Scaling globally across APAC, MENA, UK/Europe and North America.</p>
+      <p class="up">Our portfolio operates synchronously through a unified agentic framework. We partner with large enterprises across our key regions to build and deploy autonomous AI solutions, optimizing infrastructure and driving regional growth, all governed from our central HQ.</p>
+      <div class="core up">
+        <div class="core-top mono"><span><i class="pulse"></i>System core</span><span>The Heart — Singapore HQ</span></div>
+        <div class="core-m"><div><span class="mono">Tasks today</span><b id="tasks">140,283</b></div><div><span class="mono">Messages exchanged</span><b id="msgs">892,105</b></div></div>
+      </div>
+    </div>
+    <div class="orbit-wrap">
+      <svg class="orbits" id="orbits" viewBox="-300 -300 600 600" role="img" aria-label="Agents across Biltflow, Replaice, HuntJobs, Northstar and Group HQ orbiting the Singapore core"></svg>
+      <p class="orbit-tip mono" id="orbitTip">Hover an agent</p>
+    </div>
+  </div>
+  <p class="wrap heart-note up">An AI-first operating core. Specialized agents across Biltflow, Replaice, HuntJobs, Northstar and Group HQ process data, monitor capital flows and execute operational directives around the clock — orchestrated and governed from Singapore.</p>
+</section>
+
+<!-- 04 PORTFOLIO: draggable track-record carousel -->
+<section class="portfolio" id="portfolio" data-theme="light" data-chapter="Portfolio">
+  <div class="wrap pf-head">
+    <div>
+      <p class="kicker mono"><span>03</span>Portfolio &amp; Divisions</p>
+      <h2 class="h2">Operating Companies</h2>
+    </div>
+    <div class="pf-ctrl">
+      <p class="mono">Drag · or use arrows</p>
+      <div><button class="sq" id="pfPrev" aria-label="Previous company">←</button><button class="sq" id="pfNext" aria-label="Next company">→</button></div>
+    </div>
+  </div>
+  <div class="carousel" id="carousel" tabindex="0" aria-label="Portfolio companies — drag or use arrow keys">
+    <div class="track" id="track"></div>
+  </div>
+  <div class="wrap"><a class="btn-line dark" href="https://www.huntglobal.co/portfolio" target="_blank" rel="noopener">View all investments <span>→</span></a></div>
+</section>
+
+<!-- 05 PRACTICE: pinned chapters with self-drawing line art -->
+<section class="practice" id="practice" data-theme="light" data-chapter="Practice">
+  <div class="pr-pin">
+    <div class="wrap pr-grid">
+      <div class="pr-left">
+        <p class="kicker mono"><span>04</span>How we build</p>
+        <div class="pr-num" aria-hidden="true"><div class="pr-num-in" id="prNum"><span>01</span><span>02</span><span>03</span><span>04</span></div><em>/04</em></div>
+        <div class="pr-texts" id="prTexts">
+          <article class="on"><h3>Investment</h3><p class="pr-lead">Permanent Capital.</p><p>We deploy our own patient capital with complete alignment and active ownership. We invest our own capital, ensuring complete alignment with our ventures. We don't dabble. We dominate.</p><a class="btn-line dark" href="https://www.huntglobal.co/practice/investment" target="_blank" rel="noopener">Explore practice <span>→</span></a></article>
+          <article><h3>Venture Building</h3><p class="pr-lead">Deep operational and capital deployment.</p><p>Our 120+ team works inside every venture. We build from within, we do not advise from the sidelines — forming companies, developing commercial models and scaling operating infrastructure.</p><a class="btn-line dark" href="https://www.huntglobal.co/practice/venture-building" target="_blank" rel="noopener">Explore practice <span>→</span></a></article>
+          <article><h3>Technology &amp; Engineering</h3><p class="pr-lead">IP at the core.</p><p>With IP at the core of our strategy, we build proprietary systems designed to compound, scaling these innovations globally from our Singapore headquarters. 39+ patents filed across our portfolio.</p><a class="btn-line dark" href="https://www.huntglobal.co/practice/technology-engineering" target="_blank" rel="noopener">Explore practice <span>→</span></a></article>
+          <article><h3>Construction Intelligence</h3><p class="pr-lead">The AI operating system for construction.</p><p>BiltFlow OS™ connects every team, document, estimate, and supplier into one intelligent agentic workflow, from site discovery to project closeout.</p><a class="btn-line dark" href="https://www.huntglobal.co/practice/construction-intelligence" target="_blank" rel="noopener">Explore practice <span>→</span></a></article>
+        </div>
+        <div class="pr-dots" id="prDots"><button class="on" aria-label="Investment"></button><button aria-label="Venture Building"></button><button aria-label="Technology and Engineering"></button><button aria-label="Construction Intelligence"></button></div>
+      </div>
+      <div class="pr-art"><svg id="prArt" viewBox="0 0 500 500" role="img" aria-label="Practice illustration"></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 PRINCIPLES: inverted cursor spotlight -->
+<section class="ops" id="ops" data-theme="light" data-chapter="How we operate">
+  <div class="blob" id="blob" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="kicker mono"><span>05</span>How we operate</p>
+    <h2 class="h2">Four principles behind every company we build.</h2>
+    <ol class="plist" id="plist">
+      <li><button><span class="mono">01</span><b>Permanent Capital</b><i>+</i></button><div><p>We invest our own capital, ensuring complete alignment with our ventures. We don't dabble. We dominate.</p></div></li>
+      <li><button><span class="mono">02</span><b>Operational Depth</b><i>+</i></button><div><p>Our 120+ team works inside every venture. We build from within, we do not advise from the sidelines — forming companies, developing commercial models and scaling operating infrastructure.</p></div></li>
+      <li><button><span class="mono">03</span><b>IP at the Core</b><i>+</i></button><div><p>With 39+ patents filed across our portfolio, we develop proprietary, patent-protected technology designed to compound into long-term structural advantage.</p></div></li>
+      <li><button><span class="mono">04</span><b>Global by Design</b><i>+</i></button><div><p>We grow our core regions through autonomous products and partner with enterprises building their own AI — consistently governed from our Singapore headquarters.</p></div></li>
+    </ol>
+  </div>
+  <div class="values" aria-label="Vision and values"><div class="values-run" id="valuesRun">
+    <span>Conviction</span><span>Discipline</span><span>Ownership</span><span>Execution</span><span>Partnership</span><span>Long-term thinking</span>
+    <span>Conviction</span><span>Discipline</span><span>Ownership</span><span>Execution</span><span>Partnership</span><span>Long-term thinking</span>
+  </div></div>
+  <p class="wrap values-note up">Hunt Global is built on a foundation of Conviction, Discipline, Ownership, Execution, Partnership, and Long-term thinking. <strong>We do not dabble. We dominate.</strong></p>
+</section>
+
+<!-- 07 REGIONS: dot map -->
+<section class="regions" id="regions" data-theme="grey" data-chapter="Global presence">
+  <div class="wrap">
+    <div class="reg-head">
+      <div>
+        <p class="kicker mono"><span>06</span>Global Presence</p>
+        <h2 class="h2">Governed from Singapore. <span class="soft">Delivering autonomous intelligence to the world.</span></h2>
+      </div>
+      <div class="rtabs mono" id="rtabs" role="tablist"><button class="on" data-r="0">APAC</button><button data-r="1">MENA</button><button data-r="2">UK/Europe</button><button data-r="3">North America</button></div>
+    </div>
+    <div class="map-box">
+      <svg class="map" id="map" viewBox="0 0 1000 420" role="img" aria-label="World map with Hunt Global locations"></svg>
+      <div class="map-card" id="mapCard"><p class="mono" id="mapReg">APAC</p><p id="mapText"></p></div>
+    </div>
+    <ul class="clocks" id="clocks"></ul>
+    <div class="reg-copy">
+      <p class="lead up">Regional growth through autonomous technology.</p>
+      <p class="up">Our global footprint is defined not by capital deployment, but by enterprise partnership. We partner with large institutional clients across our key regions to build, integrate, and scale autonomous AI solutions. By deploying our proprietary operating systems into these markets, we help accelerate regional growth, enabling our partners to operate with unprecedented intelligence and efficiency. Every deployment is orchestrator-led and governed from our Singapore headquarters, ensuring institutional-grade security and capability globally.</p>
+    </div>
+    <blockquote class="quote up">“Singapore is not where we happen to be. It is the strategic foundation everything we build is designed around.”<cite class="mono">Why Singapore — Institutional IP framework. World-class governance.</cite></blockquote>
+  </div>
+</section>
+
+<!-- 08 GOVERNANCE + INSIGHTS -->
+<section class="gov" id="governance" data-theme="light" data-chapter="Governance">
+  <div class="wrap">
+    <p class="kicker mono"><span>07</span>Governance</p>
+    <h2 class="h2">Enterprise-grade Security &amp; Governance</h2>
+    <p class="lead up">Rigorous security and institutional governance are the foundations for our global enterprise AI deployment.</p>
+    <ul class="grid8" id="grid8">
+      <li><span class="mono">01</span>SOC 2 Type II</li><li><span class="mono">02</span>ISO/IEC 27001</li><li><span class="mono">03</span>ISO/IEC 42001 (AI)</li><li><span class="mono">04</span>GDPR</li>
+      <li><span class="mono">05</span>Singapore PDPA</li><li><span class="mono">06</span>MAS TRM Aligned</li><li><span class="mono">07</span>ACRA Registered</li><li class="hq"><span class="mono">HQ</span>Governed from Singapore</li>
+    </ul>
+    <div class="ins">
+      <div><p class="kicker mono"><span>—</span>Insights</p><p>Research, updates, and market perspectives from the Hunt Global portfolio.</p></div>
+      <a class="ins-card" href="https://www.huntglobal.co/insights" target="_blank" rel="noopener">
+        <span class="mono">Articles · 2024</span>
+        <h3>Enterprise AI and Institutional Governance</h3>
+        <p>How rigorous MAS and ACRA frameworks accelerate our global AI deployment.</p>
+        <span class="mono rd">Read article →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 09 CONTACT -->
+<section class="contact" id="contact" data-theme="dark" data-chapter="Contact">
+  <div class="wrap">
+    <p class="kicker mono"><span>08</span>Work with us</p>
+    <h2 class="prox" id="prox" aria-label="Let’s build what comes next.">Let’s build what comes next.</h2>
+    <div class="contact-grid">
+      <p class="lead">For investment opportunities, strategic partnerships and portfolio enquiries, speak with Hunt Global. Governed from Singapore.</p>
+      <form class="form" id="form">
+        <div class="seg mono">
+          <label><input type="radio" name="topic" value="Investment opportunity" checked><span>Investment</span></label>
+          <label><input type="radio" name="topic" value="Strategic partnership"><span>Partnership</span></label>
+          <label><input type="radio" name="topic" value="Portfolio enquiry"><span>Portfolio</span></label>
+        </div>
+        <label class="fld"><span class="mono">Name</span><input name="name" required autocomplete="name"></label>
+        <label class="fld"><span class="mono">Email</span><input name="email" type="email" required autocomplete="email"></label>
+        <label class="fld"><span class="mono">Company</span><input name="company" autocomplete="organization"></label>
+        <label class="fld"><span class="mono">Message</span><textarea name="message" rows="3" required></textarea></label>
+        <button class="btn-solid" type="submit">Start a conversation <span>→</span></button>
+        <p class="mono note" id="note">Opens your email app · hello@huntglobal.co</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" data-theme="dark">
+  <div class="wrap">
+    <div class="f-top">
+      <a href="#hero" class="logo inv" aria-label="Hunt Global"><svg class="logo-mark" viewBox="0 0 520 490" aria-hidden="true"><use href="#hgMark"/></svg><span class="logo-word"><b>HUNT</b><span>GLOBAL</span></span></a>
+      <form class="news" id="news"><label class="mono" for="nEmail">Subscribe to our newsletter</label><div><input id="nEmail" type="email" required placeholder="Email address"><button class="mono">Submit</button></div></form>
+    </div>
+    <div class="f-cols">
+      <div><p class="mono h">Hunt Global</p><p>Level 8, 2 Venture Drive<br>Singapore 608526</p><a href="mailto:hello@huntglobal.co">hello@huntglobal.co</a></div>
+      <div><p class="mono h">Hunt Global</p><a href="https://www.huntglobal.co/about" target="_blank" rel="noopener">About Us</a><a href="https://www.huntglobal.co/about/vision-values" target="_blank" rel="noopener">Vision &amp; Values</a><a href="https://www.huntglobal.co/about/approach" target="_blank" rel="noopener">Approach</a><a href="https://www.huntglobal.co/about/why-singapore" target="_blank" rel="noopener">Why Singapore</a></div>
+      <div><p class="mono h">Portfolio</p><a href="https://www.huntglobal.co/portfolio/biltflow" target="_blank" rel="noopener">Biltflow</a><a href="https://www.huntglobal.co/portfolio/replaice-technologies" target="_blank" rel="noopener">Replaice Technologies</a><a href="https://www.huntglobal.co/portfolio/huntjobs" target="_blank" rel="noopener">HuntJobs</a><a href="https://www.huntglobal.co/portfolio/northstar" target="_blank" rel="noopener">Northstar</a><a href="https://www.huntglobal.co/portfolio/tribe" target="_blank" rel="noopener">tribe</a></div>
+      <div><p class="mono h">Practice</p><a href="https://www.huntglobal.co/practice/investment" target="_blank" rel="noopener">Investment</a><a href="https://www.huntglobal.co/practice/venture-building" target="_blank" rel="noopener">Venture Building</a><a href="https://www.huntglobal.co/practice/technology-engineering" target="_blank" rel="noopener">Technology &amp; Engineering</a><a href="https://www.huntglobal.co/practice/construction-intelligence" target="_blank" rel="noopener">Construction Intelligence</a></div>
+      <div><p class="mono h">Global Presence</p><p>Singapore — Group HQ<br>Sydney, Australia<br>Bangalore, India<br>San Francisco, USA<br>London, UK</p></div>
+    </div>
+    <div class="f-big prox" id="proxFoot" aria-hidden="true">HUNT GLOBAL</div>
+    <div class="f-bot mono"><span>© 2026 Hunt Global PTE Ltd. All rights reserved.</span><span><a href="https://www.huntglobal.co/privacy" target="_blank" rel="noopener">Privacy Policy</a> · <a href="https://www.huntglobal.co/terms" target="_blank" rel="noopener">Terms &amp; Conditions</a> · <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></span></div>
+  </div>
+</footer>
+
+<!-- expanded company (FLIP) -->
+<div class="detail" id="detail" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="dName">
+  <div class="detail-bg" id="detailBg"></div>
+  <div class="detail-in" id="detailIn">
+    <button class="detail-x mono" id="detailX">Close ✕</button>
+    <p class="mono" id="dCat"></p>
+    <h2 id="dName"></h2>
+    <div class="d-grid">
+      <div class="d-logo" id="dLogo"></div>
+      <div><p class="d-desc" id="dDesc"></p><ul class="d-meta mono" id="dMeta"></ul><div class="d-links" id="dLinks"></div></div>
+    </div>
+    <div class="d-nav mono"><button id="dPrev">← Previous</button><span id="dIdx"></span><button id="dNext">Next →</button></div>
+  </div>
+</div>
+
+<div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
